@@ -13,7 +13,7 @@ Apaixonado por tecnologia, desenvolvimento web e criação de aplicações moder
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 
-  <a href="https://www.linkedin.com/in/brenosilvxz/">
+  <a href="https://www.linkedin.com/in/jos%C3%A9-breno-951744414?utm_source=share_via&utm_content=profile&utm_medium=member_android">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 
@@ -23,15 +23,15 @@ Apaixonado por tecnologia, desenvolvimento web e criação de aplicações moder
 </p>
 
 <p align="center">
-🔗 <strong>LinkedIn:</strong>
-<a href="https://www.linkedin.com/in/brenosilvxz/" target="_blank">
-linkedin.com/in/brenosilvxz
+💼 <strong>LinkedIn:</strong>
+<a href="https://www.linkedin.com/in/jos%C3%A9-breno-951744414?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+Acesse meu perfil
 </a>
 </p>
 
 ---
 
-# 👨‍💻 Sobre mim
+## 👨‍💻 Sobre mim
 
 Olá! Sou **José Breno**, estudante de **Desenvolvimento Web** e apaixonado por tecnologia.
 
@@ -53,7 +53,7 @@ Meu objetivo é atuar como **Desenvolvedor Full Stack**, criando soluções esca
 
 ---
 
-# 🛠️ Tecnologias e Ferramentas
+## 🛠️ Tecnologias e Ferramentas
 
 <div align="center">
 
@@ -71,7 +71,7 @@ Meu objetivo é atuar como **Desenvolvedor Full Stack**, criando soluções esca
 
 ---
 
-# 📊 Estatísticas
+## 📊 Estatísticas
 
 <div align="center">
 
@@ -83,7 +83,7 @@ Meu objetivo é atuar como **Desenvolvedor Full Stack**, criando soluções esca
 
 ---
 
-# 🐍 Contribuições
+## 🐍 Contribuições
 
 <div align="center">
 
@@ -97,7 +97,7 @@ Meu objetivo é atuar como **Desenvolvedor Full Stack**, criando soluções esca
 
 ---
 
-# 🌐 Contato
+## 🌐 Contato
 
 <div align="center">
 
@@ -105,8 +105,8 @@ Meu objetivo é atuar como **Desenvolvedor Full Stack**, criando soluções esca
 <img src="https://img.shields.io/badge/GitHub-Brenosilvxz-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
-<a href="https://www.linkedin.com/in/brenosilvxz/">
-linkedin.com/in/brenosilvxz
+<a href="https://www.linkedin.com/in/jos%C3%A9-breno-951744414?utm_source=share_via&utm_content=profile&utm_medium=member_android">
+<img src="https://img.shields.io/badge/LinkedIn-José%20Breno-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 
 <a href="https://www.instagram.com/brenosilvxz/">
@@ -117,6 +117,15 @@ linkedin.com/in/brenosilvxz
 
 ---
 
+<div align="center">
+
+### 💼 Vamos nos conectar!
+
+Caso queira conversar sobre tecnologia, projetos ou oportunidades, fique à vontade para entrar em contato pelo LinkedIn.
+
+👉 <a href="https://www.linkedin.com/in/jos%C3%A9-breno-951744414?utm_source=share_via&utm_content=profile&utm_medium=member_android">Acesse meu perfil no LinkedIn</a>
+
+<br>
 
 ### 💻 *Transformando aprendizado em código.*
 
