@@ -71,9 +71,6 @@ Meu objetivo é atuar como **Desenvolvedor Full Stack**, criando soluções esca
 
 ---
 
-
----
-
 ## 🌐 Contato
 
 <div align="center">
