@@ -71,29 +71,6 @@ Meu objetivo é atuar como **Desenvolvedor Full Stack**, criando soluções esca
 
 ---
 
-## 📊 Estatísticas
-
-<div align="center">
-
-<img height="180em" src="https://raw.githubusercontent.com/Brenosilvxz/Brenosilvxz/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=pt-br&hide_border=false&order=1"/>
-
-<img height="180em" src="https://raw.githubusercontent.com/Brenosilvxz/Brenosilvxz/languages-output/languages.svg?locale=pt-br&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=dracula&hide_border=false&order=2"/>
-
-</div>
-
----
-
-## 🐍 Contribuições
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Brenosilvxz/Brenosilvxz/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Brenosilvxz/Brenosilvxz/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/Brenosilvxz/Brenosilvxz/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
-
-</div>
 
 ---
 
